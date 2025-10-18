@@ -3,6 +3,7 @@ using UnityEngine;
 using System.Collections;
 using SL = FourtySevenSunshine.MaskProtoType.ServiceLocator;
 using DG.Tweening;
+using Unity.Cinemachine;
 
 namespace FourtySevenSunshine.MaskProtoType.Grid
 {
@@ -14,10 +15,10 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
         [SerializeField] private float spacing = 1.1f;
         [SerializeField] private MaskTile[] maskPrefabs;
         [SerializeField] private ParticleSystem clearEffect;
+        [SerializeField] private CinemachineImpulseSource impulseSource;
 
         private MaskTile[,] maskTiles;
 
-        // 👉 thêm 2 biến dùng chung cho mọi tính toán tọa độ
         private float tileSpacing;
         private Vector2 startPos;
 
@@ -98,7 +99,6 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
                 return true;
             }
 
-            // revert nếu không match
             maskTiles[ax, ay] = a;
             maskTiles[bx, by] = b;
             a.Init(ax, ay, a.SpriteRender.sprite);
@@ -117,8 +117,8 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
             {
                 yield return ClearMatches(matches);
                 yield return DropMask();
-                yield return new WaitForSeconds(0.1f);
-                StartCoroutine(CheckAndClearMatches()); // cascade
+                yield return new WaitForSeconds(0.05f);
+                StartCoroutine(CheckAndClearMatches());
             }
         }
 
@@ -127,20 +127,24 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
             foreach (var tile in matches)
             {
                 if (clearEffect != null) Instantiate(clearEffect, tile.transform.position, Quaternion.identity);
+                if (impulseSource != null)
+                {
+                    float intensity = Mathf.Clamp(matches.Count / 7f, 0.2f, 0.5f);
+                    Vector3 shakeDir = Vector3.up * 0.25f * intensity;
+                    impulseSource.GenerateImpulse(shakeDir);
+                }
                 maskTiles[tile.X, tile.Y] = null;
                 Destroy(tile.gameObject);
             }
             yield return null;
         }
 
-        // ✅ viết lại hoàn toàn, dùng tileSpacing + startPos thống nhất
         private IEnumerator DropMask()
         {
             for (int x = 0; x < width; x++)
             {
-                int nextFillY = 0; // vị trí hàng thấp nhất sẽ được lấp tiếp theo
+                int nextFillY = 0;
 
-                // 1) Nén cột: duyệt từ dưới lên, di chuyển tile xuống nextFillY
                 for (int y = 0; y < height; y++)
                 {
                     var tile = maskTiles[x, y];
@@ -148,25 +152,23 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
 
                     if (y != nextFillY)
                     {
-                        // cập nhật mảng
                         maskTiles[x, nextFillY] = tile;
                         maskTiles[x, y] = null;
 
-                        // tween xuống đúng vị trí lưới
                         Vector3 targetPos = GetWorldPos(x, nextFillY);
-                        tile.transform.DOMove(targetPos, 0.3f).SetEase(Ease.OutBounce);
+                        tile.transform
+                            .DOMove(targetPos, 0.3f)
+                            .SetEase(Ease.OutCubic)
+                            .SetDelay(Random.Range(0f, 0.05f)); 
                         tile.Init(x, nextFillY, tile.SpriteRender.sprite);
                     }
 
                     nextFillY++;
                 }
 
-                // 2) Refill phần còn trống phía trên
                 for (int y = nextFillY; y < height; y++)
                 {
                     Vector3 targetPos = GetWorldPos(x, y);
-
-                    // (đẹp hơn) spawn cao hơn 1–2 ô rồi tween xuống
                     Vector3 spawnPos = targetPos + Vector3.up * (tileSpacing * 2f);
 
                     MaskTile prefab = maskPrefabs[Random.Range(0, maskPrefabs.Length)];
@@ -174,12 +176,14 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
                     newTile.Init(x, y, newTile.SpriteRender.sprite);
                     maskTiles[x, y] = newTile;
 
-                    newTile.transform.DOMove(targetPos, 0.25f).SetEase(Ease.OutCubic);
+                    newTile.transform
+                        .DOMove(targetPos, 0.25f)
+                        .SetEase(Ease.OutCubic)
+                        .SetDelay(Random.Range(0f, 0.05f)); 
                 }
             }
 
-            // chờ 1 frame để tween bắt đầu
-            yield return null;
+            yield return new WaitForSeconds(0.4f);
         }
     }
 }
