@@ -3,52 +3,28 @@
   "WorkspaceRootPath": "E:\\Project\\Unity\\Mask_Project_16-10\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\gameplaysystem\\missionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\gameplaysystem\\missionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|e:\\project\\unity\\mask_project_16-10\\assets\\1.1 scripts\\ui\\uigameplay\\uiscoredisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\ui\\uigameplay\\uiscoredisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\scriptetableobject\\missiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\scriptetableobject\\missiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\enumdefine\\missiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\enumdefine\\missiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|e:\\project\\unity\\mask_project_16-10\\assets\\1.1 scripts\\grid\\gridmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\grid\\gridmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\core\\servicelocatorscenebootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\core\\servicelocatorscenebootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\core\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\core\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\grid\\matchdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\grid\\matchdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\core\\servicelocatorglobalbootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\core\\servicelocatorglobalbootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\core\\servicelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\core\\servicelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\core\\bootstrapper..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\core\\bootstrapper..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\manager\\inputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\manager\\inputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\grid\\masktile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\grid\\masktile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|E:\\Project\\Unity\\Mask_Project_16-10\\assets\\1.1 scripts\\core\\dlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05182462-9558-B786-5EB8-8BF001327E16}|Assembly-CSharp.csproj|solutionrelative:assets\\1.1 scripts\\core\\dlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Project\\Unity\\Mask_Project_16-10\\Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\EditorSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\EditorSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Project\\Unity\\Mask_Project_16-10\\Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\ProjectSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\ProjectSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -78,103 +54,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "EditorSettings.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\EditorSettings.cs",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\EditorSettings.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\EditorSettings.cs",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\EditorSettings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "UIScoreDisplay.cs",
+              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\UI\\UIGamePlay\\UIScoreDisplay.cs",
+              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\UI\\UIGamePlay\\UIScoreDisplay.cs",
+              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\UI\\UIGamePlay\\UIScoreDisplay.cs",
+              "RelativeToolTip": "Assets\\1.1 Scripts\\UI\\UIGamePlay\\UIScoreDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T07:03:14.961Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProjectSettings.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\ProjectSettings.cs",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\ProjectSettings.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\ProjectSettings.cs",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.sequences@f969dac3a2cb\\Editor\\Settings\\ProjectSettings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T07:03:13.728Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MatchDetector.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Grid\\MatchDetector.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Grid\\MatchDetector.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Grid\\MatchDetector.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Grid\\MatchDetector.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T05:30:26.491Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DLogger.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\DLogger.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Core\\DLogger.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\DLogger.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Core\\DLogger.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T17:02:54.841Z"
+              "WhenOpened": "2025-10-19T04:25:51.4Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ServiceManager.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceManager.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Core\\ServiceManager.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceManager.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Core\\ServiceManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Title": "MissionData.cs",
+              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\ScripteTableObject\\MissionData.cs",
+              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\ScripteTableObject\\MissionData.cs",
+              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\ScripteTableObject\\MissionData.cs",
+              "RelativeToolTip": "Assets\\1.1 Scripts\\ScripteTableObject\\MissionData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T17:01:51.121Z"
+              "WhenOpened": "2025-10-19T04:08:11.082Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ServiceLocatorSceneBootstrapper.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceLocatorSceneBootstrapper.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Core\\ServiceLocatorSceneBootstrapper.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceLocatorSceneBootstrapper.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Core\\ServiceLocatorSceneBootstrapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "MissionManager.cs",
+              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\GamePlaySystem\\MissionManager.cs",
+              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\GamePlaySystem\\MissionManager.cs",
+              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\GamePlaySystem\\MissionManager.cs",
+              "RelativeToolTip": "Assets\\1.1 Scripts\\GamePlaySystem\\MissionManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T17:01:45.53Z"
+              "WhenOpened": "2025-10-19T03:41:53.335Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ServiceLocatorGlobalBootstrapper.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceLocatorGlobalBootstrapper.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Core\\ServiceLocatorGlobalBootstrapper.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceLocatorGlobalBootstrapper.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Core\\ServiceLocatorGlobalBootstrapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "MissionType.cs",
+              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\EnumDefine\\MissionType.cs",
+              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\EnumDefine\\MissionType.cs",
+              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\EnumDefine\\MissionType.cs",
+              "RelativeToolTip": "Assets\\1.1 Scripts\\EnumDefine\\MissionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T17:01:23.481Z"
+              "WhenOpened": "2025-10-19T02:55:21.837Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ServiceLocator.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceLocator.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Core\\ServiceLocator.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\ServiceLocator.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Core\\ServiceLocator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T17:01:08.891Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "Bootstrapper..cs",
               "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Core\\Bootstrapper..cs",
               "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Core\\Bootstrapper..cs",
@@ -182,44 +114,21 @@
               "RelativeToolTip": "Assets\\1.1 Scripts\\Core\\Bootstrapper..cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAcwBMAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T16:58:04.308Z"
+              "WhenOpened": "2025-10-16T16:58:04.308Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "InputManager.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Manager\\InputManager.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Manager\\InputManager.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Manager\\InputManager.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Manager\\InputManager.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAmwE0AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T16:41:42.729Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "GridManager.cs",
               "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Grid\\GridManager.cs",
               "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Grid\\GridManager.cs",
               "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Grid\\GridManager.cs",
               "RelativeToolTip": "Assets\\1.1 Scripts\\Grid\\GridManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAQwIcAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-16T13:56:18.315Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MaskTile.cs",
-              "DocumentMoniker": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Grid\\MaskTile.cs",
-              "RelativeDocumentMoniker": "Assets\\1.1 Scripts\\Grid\\MaskTile.cs",
-              "ToolTip": "E:\\Project\\Unity\\Mask_Project_16-10\\Assets\\1.1 Scripts\\Grid\\MaskTile.cs",
-              "RelativeToolTip": "Assets\\1.1 Scripts\\Grid\\MaskTile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T13:51:46.84Z"
             }
           ]
         },

@@ -4,6 +4,7 @@ using System.Collections;
 using SL = FourtySevenSunshine.MaskProtoType.ServiceLocator;
 using DG.Tweening;
 using Unity.Cinemachine;
+using FourtySevenSunshine.MaskProtoType.Manager.Mission;
 
 namespace FourtySevenSunshine.MaskProtoType.Grid
 {
@@ -22,6 +23,8 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
         private float tileSpacing;
         private Vector2 startPos;
 
+        private MissionManager missionManager;
+
         private void Awake()
         {
             SL.ServiceLocator.ForSceneOf(this).Register(this);
@@ -29,6 +32,8 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
 
         private void Start()
         {
+            SL.ServiceLocator.ForSceneOf(this).Get(out missionManager);
+
             GenerateGrid();
             StartCoroutine(CheckAndClearMatches());
         }
@@ -135,6 +140,12 @@ namespace FourtySevenSunshine.MaskProtoType.Grid
                 }
                 maskTiles[tile.X, tile.Y] = null;
                 Destroy(tile.gameObject);
+            }
+            if (missionManager != null)
+            {
+                int score = 30 + Mathf.Max(0, (matches.Count - 3)) * 10;
+                missionManager.ProgressMission(MissionType.Score, score);
+                Debug.Log($"[Mission] Type=Score | +{score} điểm | Total={missionManager.GetTotalScore()}");
             }
             yield return null;
         }
